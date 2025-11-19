@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans bg-bestdog-turquoise text-bestdog-dark;
+}
+
+.gradient-bg {
+  background: radial-gradient(circle at top left, #ffe84d 0, transparent 55%),
+              radial-gradient(circle at bottom right, #ff9f4a 0, transparent 55%),
+              #06c1d4;
+}
